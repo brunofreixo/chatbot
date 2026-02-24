@@ -1,11 +1,3 @@
-/* =========================================================
-   HFB Chat UI — CSS limpo (AdminLTE + ASP)
-   - Variáveis centralizadas
-   - Sem regras duplicadas
-   - Gradiente teal institucional
-   ========================================================= */
-
-/* ---------- Design tokens ---------- */
 :root{
   /* Brand */
   --hfb-gradient: linear-gradient(90deg, #0f766e, #14b8a6);
@@ -150,7 +142,7 @@ html, body{
 }
 
 /* =========================================================
-   Chat messages (novo layout com .msg-row / .msg-bubble)
+   Mnesagens do chat
    ========================================================= */
 .msg-row{
   display:flex;
@@ -220,7 +212,6 @@ html, body{
   color: #fff !important;
 }
 
-/* Meta / hora */
 .msg-meta{
   font-size: 11px;
   color: var(--hfb-muted);
@@ -231,7 +222,7 @@ html, body{
   color: rgba(255,255,255,.75);
 }
 
-/* Label "Você:" e "Assistente..." */
+/* Label */
 .msg-label{
   font-size: 12px;
   font-weight: 600;
@@ -243,7 +234,7 @@ html, body{
   color: #0f766e;
 }
 
-/* Animation */
+/* Animação */
 .msg-anim{
   animation: msgIn .16s ease-out;
 }
@@ -253,7 +244,6 @@ html, body{
   to   { opacity: 1; transform: translateY(0); }
 }
 
-/* Typing indicator */
 .typing{
   display:inline-flex;
   gap:4px;
@@ -276,10 +266,6 @@ html, body{
   40% { opacity: 1; transform: translateY(-2px); }
 }
 
-/* =========================================================
-   Compatibilidade (layout antigo .message.*)
-   Se você não usa mais .message, pode remover este bloco.
-   ========================================================= */
 .chat-container .message{
   max-width: 78%;
   padding: 10px 12px;
@@ -303,7 +289,7 @@ html, body{
 }
 
 /* =========================================================
-   Footer institucional (logos)
+   Footer institucional (com a logo do hospital)
    ========================================================= */
 .footer-hfb{
   background: #fff;
