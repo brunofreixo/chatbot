@@ -7,7 +7,7 @@ Response.CharSet = "UTF-8"
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
-    <title>Chat HFB</title>
+    <title>Assistente Virtual HFB</title>
     <link rel="stylesheet" href="plugins/fontawesome-free/css/all.min.css">
     <link rel="stylesheet" href="dist/css/adminlte.min.css">
     <link rel="stylesheet" href="chatbot.css">
@@ -28,19 +28,22 @@ Response.CharSet = "UTF-8"
     <!-- Chat -->
     <div class="chat-container">
         <div class="chat-header">
-            <h5><i class="fas fa-robot"></i> Chat HFB</h5>
+            <h5>
+                <i class="fas fa-hospital"></i>
+                Assistente Virtual HFB
+            </h5>
         </div>
 
-        <div id="chat" class="chat-body">
+        <div id="chat" class="chat-body"></div>
             <%
             If IsEmpty(Session("chat_history")) Or Session("chat_history") = "" Then
                 Dim primeiraMsg
-                primeiraMsg = "<div class='message bot'><span>Chat HFB:</span> Olá! Me diga o que está procurando.</div>"
+                primeiraMsg = "<div class='message bot'><span>Assistente Virtual HFB:</span> Olá! Me diga o que está procurando.</div>"
                 Session("chat_history") = primeiraMsg
             End If
             Response.Write Session("chat_history")
             %>
-        </div>
+        
 
         <div class="chat-footer">
             <input type="text" id="pergunta" class="form-control" placeholder="Digite sua mensagem..." autofocus />

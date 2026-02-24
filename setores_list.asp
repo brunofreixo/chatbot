@@ -5,7 +5,7 @@ Response.ContentType = "text/html; charset=UTF-8"
 Dim conn, rs, sql
 
 Set conn = Server.CreateObject("ADODB.Connection")
-conn.Open "Driver={MySQL ODBC 3.51 Driver};DATABASE=bot_veronica;SERVER=10.21.88.12;UID=bot_veronica;PASSWORD=BotVer@2025"
+conn.Open "Driver={MySQL ODBC 8.4 Unicode Driver};DATABASE=bot_veronica_novo;SERVER=localhost;UID=root;PASSWORD=Ibituruna#94"
 
 sql = "SELECT setor, COUNT(*) AS qtd_arquivos FROM pops WHERE ativo = 1 GROUP BY setor ORDER BY setor"
 

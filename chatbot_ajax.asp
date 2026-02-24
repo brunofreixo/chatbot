@@ -12,12 +12,12 @@ If pergunta = "" Then
 End If
 
 If IsEmpty(Session("chat_history")) Or Session("chat_history") = "" Then
-    Session("chat_history") = "<div class='message bot'><span>Chat HFB:</span> Olá! Me diga o que está procurando.</div>"
+    Session("chat_history") = "<div class='message bot'><span>Assistente Virtual HFB:</span> Olá! Me diga o que está procurando.</div>"
 End If
 
 ' Conexão
 Set conn = Server.CreateObject("ADODB.Connection")
-conn.Open "Driver={MySQL ODBC 3.51 Driver};DATABASE=bot_veronica;SERVER=10.21.88.12;UID=bot_veronica;PASSWORD=BotVer@2025"
+conn.Open "Driver={MySQL ODBC 8.4 Unicode Driver};DATABASE=bot_veronica_novo;SERVER=localhost;UID=root;PASSWORD=Ibituruna#94"
 
 If Err.Number <> 0 Then
     Response.Write "Erro ao conectar ao banco."
@@ -58,7 +58,7 @@ conn.Close
 Set conn = Nothing
 
 ' Atualiza o histórico
-Session("chat_history") = Session("chat_history") & "<div class='message bot'><span>Chat HFB:</span> " & resposta & "</div>"
+Session("chat_history") = Session("chat_history") & "<div class='message bot'><span>Assistente Virtual HFB:</span> " & resposta & "</div>"
 
 Response.Write resposta
 %>
