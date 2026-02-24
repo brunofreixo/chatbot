@@ -27,9 +27,10 @@ Response.CharSet = "UTF-8"
 
     <!-- Chat -->
     <div class="chat-container">
-        <div class="chat-header">
-            <h5>
-                <i class="fas fa-hospital"></i>
+        <div class="chat-header d-flex align-items-center">
+            <img src="dist/img/AdminLTELogo.png" style="height:40px; margin-right:12px;">
+            <i class="fas fa-hospital"></i>
+            <h5 class="mb-0">&nbsp;
                 Assistente Virtual HFB
             </h5>
         </div>
@@ -52,6 +53,11 @@ Response.CharSet = "UTF-8"
                 <button class="btn btn-secondary" onclick="limparConversa()">Limpar</button>
             </div>
         </div>
+        <footer class="footer-hfb text-center">
+    <img src="dist/img/logo-hospital.png">
+</footer>
+
+
     </div>
 </div>
 

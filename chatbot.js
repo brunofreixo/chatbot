@@ -132,7 +132,19 @@ function createMsgRow({role, html, timeText}){
 
   const bubble = document.createElement("div");
   bubble.className = "msg-bubble";
-  bubble.innerHTML = html;
+
+  if(role === "user"){
+    bubble.innerHTML = `
+      <div class="msg-label">Você:</div>
+      ${html}
+  ` ;
+
+  } else {
+    bubble.innerHTML = `
+      <div class="msg-label">Assistente Virtual HFB:</div>
+      ${html}
+    `;
+  }
 
   const meta = document.createElement("div");
   meta.className = "msg-meta";
